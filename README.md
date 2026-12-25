@@ -1,2 +1,0 @@
-# boomatlas67koch
-aaaaatloooooos
